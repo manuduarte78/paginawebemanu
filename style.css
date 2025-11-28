@@ -1,0 +1,14 @@
+/* Configuração de Fonte Global e Fundo Padrão */
+body {
+    font-family: 'Inter', sans-serif;
+    /* Fundo com gradiente suave */
+    background: linear-gradient(to bottom right, #f0f4f8, #e0e8f0); /* Tons de azul e cinza muito claros */
+}
+/* Efeito de hover sutil para as seções */
+.section-card {
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+.section-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}

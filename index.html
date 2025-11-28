@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conceitos de Escolas Militares - Página Colorida</title>
+    <!-- Incluindo Tailwind CSS via CDN para estilização rápida e responsiva -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Configuração de Fonte Global e Fundo Padrão */
+        body {
+            font-family: 'Inter', sans-serif;
+            /* Fundo com gradiente suave */
+            background: linear-gradient(to bottom right, #f0f4f8, #e0e8f0); /* Tons de azul e cinza muito claros */
+        }
+        /* Efeito de hover sutil para as seções */
+        .section-card {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .section-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="text-gray-900 min-h-screen">
+
+    <!-- Cabeçalho Principal (Header) - Mais impactante com gradiente -->
+    <header class="bg-gradient-to-r from-blue-700 to-indigo-800 shadow-2xl py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-5xl sm:text-6xl font-extrabold text-white tracking-tight mb-4">
+                <span class="block transform hover:scale-105 transition duration-300 ease-in-out">
+                    Escolas Militares: Formação e Disciplina
+                </span>
+            </h1>
+            <p class="text-xl text-blue-200 font-light">
+                Descubra os pilares da educação militar em uma página visualmente rica.
+            </p>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal (Main) -->
+    <main class="max-w-5xl mx-auto p-4 sm:p-8 lg:p-12">
+
+        <!-- Seção 1: Definição e Propósito -->
+        <section class="section-card mb-12 bg-white p-8 sm:p-10 rounded-3xl shadow-xl border-t-4 border-blue-500">
+            <h2 class="text-4xl font-bold mb-5 text-blue-700">
+                1. Definição e Propósito
+            </h2>
+            <!-- Parágrafo introdutório usando tag <p> -->
+            <p class="mb-4 leading-relaxed text-gray-700 text-lg">
+                Escolas militares são instituições que moldam não apenas a mente, mas o caráter. Elas combinam currículos acadêmicos de alta qualidade com uma **formação cívico-militar rigorosa**. O objetivo é claro: desenvolver líderes com forte senso de dever e responsabilidade.
+            </p>
+            <div class="border-l-4 border-indigo-400 pl-4 py-2 bg-gray-50 rounded">
+                <p class="leading-relaxed text-gray-600 italic text-base">
+                    *Esta seção usa cores claras e bordas para destacar o conteúdo principal.*
+                </p>
+            </div>
+        </section>
+
+        <!-- Seção 2: Missão e Valores Fundamentais -->
+        <section class="section-card mb-12 bg-white p-8 sm:p-10 rounded-3xl shadow-xl border-t-4 border-indigo-500">
+            <h2 class="text-4xl font-bold mb-5 text-indigo-700">
+                2. Missão e Valores Fundamentais
+            </h2>
+            <!-- Lista não ordenada (<ul>) estilizada como "cards" internos -->
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-6 text-gray-700">
+                <!-- Itens da lista (<li>) -->
+                <li class="bg-indigo-50 p-5 rounded-xl border border-indigo-200 shadow-sm transition hover:bg-indigo-100">
+                    <h3 class="text-2xl font-semibold mb-1 text-indigo-800">
+                        Disciplina
+                    </h3>
+                    <p class="text-sm">O respeito às regras e à hierarquia, fundamental para a ordem e o desenvolvimento pessoal.</p>
+                </li>
+                <li class="bg-indigo-50 p-5 rounded-xl border border-indigo-200 shadow-sm transition hover:bg-indigo-100">
+                    <h3 class="text-2xl font-semibold mb-1 text-indigo-800">
+                        Patriotismo
+                    </h3>
+                    <p class="text-sm">Cultivo do amor pela pátria e do compromisso com os valores e a história nacional.</p>
+                </li>
+                <li class="bg-indigo-50 p-5 rounded-xl border border-indigo-200 shadow-sm transition hover:bg-indigo-100">
+                    <h3 class="text-2xl font-semibold mb-1 text-indigo-800">
+                        Excelência
+                    </h3>
+                    <p class="text-sm">Busca constante por um desempenho superior em todas as áreas, acadêmica e comportamental.</p>
+                </li>
+                <li class="bg-indigo-50 p-5 rounded-xl border border-indigo-200 shadow-sm transition hover:bg-indigo-100">
+                    <h3 class="text-2xl font-semibold mb-1 text-indigo-800">
+                        Liderança
+                    </h3>
+                    <p class="text-sm">Desenvolvimento da capacidade de motivar, guiar e tomar decisões sob pressão.</p>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Seção 3: Diferencial Curricular -->
+        <section class="section-card mb-12 bg-white p-8 sm:p-10 rounded-3xl shadow-xl border-t-4 border-green-500">
+            <h2 class="text-4xl font-bold mb-5 text-green-700">
+                3. O Diferencial Curricular
+            </h2>
+            <!-- Uso de divs para criar um layout de 3 colunas no desktop (mais dinâmico) -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-gray-700">
+                
+                <!-- Coluna 1: Atividades Complementares -->
+                <div class="p-5 rounded-lg border-2 border-green-300 bg-green-50 shadow-md">
+                    <h3 class="text-xl font-bold mb-2 text-green-800">
+                        Treinamento Físico
+                    </h3>
+                    <p class="text-sm">Rotinas diárias para manter o condicionamento físico e a resistência.</p>
+                </div>
+                
+                <!-- Coluna 2: Foco em Valores -->
+                <div class="p-5 rounded-lg border-2 border-green-300 bg-green-50 shadow-md">
+                    <h3 class="text-xl font-bold mb-2 text-green-800">
+                        Ordem Unida
+                    </h3>
+                    <p class="text-sm">Instrução fundamental que ensina a coordenação, sincronia e disciplina em grupo.</p>
+                </div>
+                
+                <!-- Coluna 3: Liderança Prática -->
+                <div class="p-5 rounded-lg border-2 border-green-300 bg-green-50 shadow-md">
+                    <h3 class="text-xl font-bold mb-2 text-green-800">
+                        Ética e Cidadania
+                    </h3>
+                    <p class="text-sm">Disciplinas focadas na formação moral e nos deveres do cidadão.</p>
+                </div>
+            </div>
+            <p class="mt-8 text-center text-lg font-medium text-gray-800 bg-yellow-100 p-4 rounded-lg border-l-4 border-yellow-500">
+                A combinação do rigor acadêmico com a formação militar cria um ambiente único de aprendizado.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Rodapé (Footer) - Mais escuro e profissional -->
+    <footer class="bg-gray-800 py-8 mt-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center">
+            <p class="text-sm text-gray-400">
+                Página desenvolvida para demonstração de conceitos de HTML e CSS (Tailwind).
+            </p>
+            <p class="text-xs text-gray-500 mt-1">
+                Versão: Estilizada e Colorida. &copy; 2025
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
